@@ -1,0 +1,7 @@
+
+streamlit>=1.42,<2.0
+groq>=0.30
+python-dotenv>=1.0
+requests>=2.32
+pandas>=2.2.3,<3.0
+numpy>=1.26.4,<3.0

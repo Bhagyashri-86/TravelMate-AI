@@ -1,0 +1,49 @@
+
+{
+  "hotels": [
+    {
+      "name": "Goa Budget Stay",
+      "destination": "Goa",
+      "price_per_night_inr": 1800,
+      "rating": 4.1
+    },
+    {
+      "name": "Beach View Hotel",
+      "destination": "Goa",
+      "price_per_night_inr": 2800,
+      "rating": 4.4
+    },
+    {
+      "name": "City Comfort Inn",
+      "destination": "Pune",
+      "price_per_night_inr": 2000,
+      "rating": 4.0
+    }
+  ],
+  "activities": [
+    {
+      "name": "Baga Beach Visit",
+      "destination": "Goa",
+      "price_per_person_inr": 200,
+      "tags": ["Beaches", "Adventure"]
+    },
+    {
+      "name": "Fort Aguada",
+      "destination": "Goa",
+      "price_per_person_inr": 100,
+      "tags": ["History"]
+    },
+    {
+      "name": "Goan Food Tour",
+      "destination": "Goa",
+      "price_per_person_inr": 500,
+      "tags": ["Food"]
+    },
+    {
+      "name": "Dudhsagar Falls",
+      "destination": "Goa",
+      "price_per_person_inr": 400,
+      "tags": ["Nature", "Adventure"]
+    }
+  ]
+}
